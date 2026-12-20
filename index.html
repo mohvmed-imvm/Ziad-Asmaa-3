@@ -1,0 +1,210 @@
+<html lang="ar" dir="rtl" class="locked"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2E0710">
+<title>Ziad♡Asmaa</title>
+<meta name="description" content="هدية راس السنة: اكتب الباسورد، افتح الهدية، شجرة الذكريات، أغنيتنا، وألبوم الشهور.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="locked">
+<div class="damask" aria-hidden="true"></div>
+
+<!-- ================= 1. شاشة القفل ================= -->
+<section class="screen lock" id="lock">
+  <div class="vignette" aria-hidden="true"></div>
+  <div class="shimmer" aria-hidden="true"></div>
+  <div class="frame-corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+
+  <h1 class="script lock-title">اكتب الباسورد<br>تفتح هديتك</h1>
+  <svg class="orn gold-orn" viewBox="0 0 132 14" aria-hidden="true">
+    <path d="M0 7h44"></path><path d="M88 7h44"></path>
+    <path class="dia" d="M66 1.2 70.4 7 66 12.8 61.6 7z"></path>
+    <circle class="dot" cx="52" cy="7" r="1.6"></circle><circle class="dot" cx="80" cy="7" r="1.6"></circle>
+  </svg>
+  <p class="lock-sub">type the password</p>
+
+  <div class="giftimg" aria-hidden="true"><img src="box-closed.svg" alt=""></div>
+
+  <div class="pw-wrap">
+    <div class="pw-field" id="pwField" aria-hidden="true">
+      <div class="pw-dots" id="dots"><i></i><i></i><i></i><i></i></div>
+    </div>
+    <button class="open-btn" id="openBtn">افتح</button>
+  </div>
+  <p class="pw-err" id="pwErr">الباسورد غلط.. جرب تاني</p>
+
+  <div class="keypad" id="keypad" role="group" aria-label="لوحة الأرقام">
+    <button class="key" data-k="1">1</button>
+    <button class="key" data-k="2">2</button>
+    <button class="key" data-k="3">3</button>
+    <button class="key" data-k="4">4</button>
+    <button class="key" data-k="5">5</button>
+    <button class="key" data-k="6">6</button>
+    <button class="key" data-k="7">7</button>
+    <button class="key" data-k="8">8</button>
+    <button class="key" data-k="9">9</button>
+    <button class="key fn" data-k="del" aria-label="مسح"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6H9L3 12l6 6h11a1 1 0 0 0 1-1V7a1 1 0 0 0-1-1z"></path><path d="M12 9.5l5 5M17 9.5l-5 5"></path></svg></button>
+    <button class="key" data-k="0">0</button>
+    <button class="key blank" tabindex="-1"></button>
+  </div>
+</section>
+
+<!-- ================= 2. الهدية ================= -->
+<section class="screen gift-screen" id="gift">
+  <div class="giftimg big" id="giftBox" role="button" tabindex="0" aria-label="دوس على الهدية عشان تفتحها">
+    <img class="g-closed" src="box-closed.svg" alt="هدية ملفوفة بشريطة دهبي">
+    <img class="g-open" src="box-open.svg" alt="" aria-hidden="true">
+    <span class="glow"></span>
+    <span class="spark" style="--dx:-90px;--dy:-120px"></span>
+    <span class="spark" style="--dx:70px;--dy:-140px"></span>
+    <span class="spark" style="--dx:-50px;--dy:-170px"></span>
+    <span class="spark" style="--dx:100px;--dy:-70px"></span>
+    <span class="spark" style="--dx:-110px;--dy:-50px"></span>
+    <span class="spark" style="--dx:15px;--dy:-195px"></span>
+  </div>
+  <p class="hint" id="giftHint">افتح الهدية</p>
+</section>
+
+<!-- ================= 3. شجرة الذكريات ================= -->
+<section class="screen tree-screen" id="tree">
+  <h2 class="script gold">شجرة الذكريات</h2>
+  <p class="lock-sub" style="margin-top:2px">our little tree</p>
+
+  <div class="tree" id="treeBox">
+    <span class="star" aria-hidden="true">★</span>
+    <div class="base" aria-hidden="true"></div>
+    <div class="candles" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+
+  <p class="hint">كمّل لتحت ↓</p>
+</section>
+
+<!-- ================= 4. الأغنية ================= -->
+<section class="screen song-screen" id="song">
+  <h2 class="script gold">شغّل أغنيتنا</h2>
+
+  <div class="vinyl-wrap">
+    <div class="vinyl" id="vinyl">
+      <div class="label">أغنيتنا<br>٢٠٢٦</div>
+    </div>
+    <button class="play-btn" id="playBtn" aria-label="شغّل الأغنية">
+      <svg id="icoPlay" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg>
+      <svg id="icoPause" viewBox="0 0 24 24" fill="currentColor" style="display:none"><path d="M6 5h4v14H6zM14 5h4v14h-4z"></path></svg>
+    </button>
+  </div>
+
+  <p class="track-name">our song · ٢٠٢٦</p>
+  <div class="progress" id="progress"><div class="fill" id="fill"></div></div>
+  <audio id="audio" loop="" playsinline="" preload="none" src="song.mp3"></audio>
+</section>
+
+<!-- ================= 5. الرسالة ================= -->
+<section class="letter-sec" id="letter">
+  <div class="letter-card">
+    <div class="seal" aria-hidden="true">✦</div>
+    <p class="letter-title">a letter for you</p>
+    <svg class="letter-orn" viewBox="0 0 132 14" aria-hidden="true">
+      <path d="M0 7h46"></path><path d="M86 7h46"></path>
+      <path class="dia" d="M66 1.4 70.2 7 66 12.6 61.8 7z"></path>
+      <path d="M52 7h4M76 7h4"></path>
+    </svg>
+
+    <!-- النص بالحرف زي ما هو مكتوب -->
+    <div class="lines" id="lines">
+      <p class="sal" style="--n: 0;">زياد</p>
+      <p style="--n: 1;">هفضل ديما شايفه انك انضف واجمل واحسن راجل في الدنيا وهتفضل الحاجه الوحيده الصح في حياتي</p>
+      <p style="--n: 2;">واكتر واحد انا حبيته وحسيت معاه بامان الدنيا كلها </p>
+      <p style="--n: 3;">وعمري مفكر احب حد بعدك لانك انت الوحيد اللي تستاهل كل الحب ده  ربنا يخليك ليا يحبيبي🫂♥️♥️♥️♾️</p>
+      <p style="--n: 4;">‏ومش عاوزه غيرك معاياا بجدد نصيبي الحلو كله خدته فيك انت  وبس</p>
+      <p style="--n: 5;">قمت بدور كل الصحاب وانت اللي عوضتني عن اي حاجه وحشه شوفتها من غيرك </p>
+      <p style="--n: 6;">من يوم معرفتك وانا مبقتش عاوزه غيرك معاياا مفيش حد حنين علياا غيرك </p>
+      <p style="--n: 7;"> ولا في حد ف حنيتك اصلا بحبكك اويي والله  انتت حبيبي اللي اتمنيتو يكون لياا </p>
+      <p style="--n: 8;">بحبك يروح قلبي 🤩♥️</p>
+      <p class="last" style="--n: 9;">كل سنة وإنت حبيبي</p>
+      <p class="last" style="--n: 10;">وكل سنة وإنت معايا</p>
+    </div>
+
+    <p class="letter-foot">من <span data-name="from">أسماء</span></p>
+  </div>
+</section>
+
+<!-- ================= 6. الألبوم ================= -->
+<!--
+  الصور في مجلد /images بالأسماء صورة.jpg … صورة.jpg.
+  عشان تبدّل أي صورة: حطّ صورتك بنفس الاسم فوق القديمة، ومش محتاج تلمس الكود.
+  تفاصيل كل صورة (الشهر والكابشن) في تفاصيل الصور
+-->
+<section class="month">
+  <h3>October</h3><p class="m-en">18/10/2024</p>
+  <div class="frame rv"><img src="photo8.jpg" width="620" height="827" alt="يناير" decoding="async"></div>
+  <p class="cap rv">خطوبتنا</p>
+</section>
+
+<section class="month">
+  <h3>march</h3><p class="m-en">30/3/2026</p>
+  <div class="frame rv"><img src="photo6.jpg" width="620" height="827" alt="مارس" decoding="async"></div>
+  <p class="cap rv">كتب كتابنا</p>
+</section>
+
+<section class="month">
+  <h3>August</h3><p class="m-en">5/8/2026</p>
+  <div class="frame rv"><img src="photo5.jpg" width="620" height="827" alt="أبريل" decoding="async"></div>
+  <p class="cap rv">الحنه</p>
+</section>
+
+<section class="month">
+  <h3>August</h3><p class="m-en">6/8/2026</p>
+  <div class="frame rv"><img src="photo4.jpg" width="620" height="827" alt="مايو" decoding="async"></div>
+  <p class="cap rv">الفرح</p>
+</section>
+
+<section class="month">
+  <h3>August</h3><p class="m-en">20/8/2026</p>
+  <div class="frame rv"><img src="photo5.jpg" width="620" height="827" alt="يوليو" decoding="async"></div>
+  <p class="cap rv">اول خروجه بعد الجواز</p>
+</section>
+
+<section class="month">
+  <h3>March</h3><p class="m-en">9/3/2025</p>
+  <div class="frame rv"><img src="photo1.jpg" width="620" height="827" alt="سبتمبر" decoding="async"></div>
+  <p class="cap rv">كلامك اللي بحبه</p>
+</section>
+
+<section class="month">
+  <h3>November</h3><p class="m-en">29/11/2024</p>
+  <div class="frame rv"><img src="photo2.jpg" width="620" height="827" alt="ألعاب نارية في سماء ليلة راس السنة" decoding="async"></div>
+  <p class="cap rv">بحبك وانت بتطمني</p>
+</section>
+
+<section class="month">
+  <h3>december</h3><p class="m-en">1/12/2023</p>
+  <div class="frame rv"><img src="photo9.jpg" width="620" height="827" alt="ألعاب نارية في سماء ليلة راس السنة" decoding="async"></div>
+  <p class="cap rv">محاولتك عشاني</p>
+</section>
+
+<section class="month">
+  <h3>February</h3><p class="m-en">14/2/2028</p>
+  <div class="frame rv"><img src="photo3.jpg" width="620" height="827" alt="ألعاب نارية في سماء ليلة راس السنة" decoding="async"></div>
+  <p class="cap rv">بحبك</p>
+</section>
+
+<!-- ================= 7. الختام ================= -->
+<section class="screen end" id="end">
+  <div class="end-card">
+    <p class="letter-title">happy new year</p>
+    <p class="names"><span data-name="from">زياد</span><span class="amp">&amp;</span><span data-name="to">مريم</span></p>
+    <p class="date">٢٠ يناير ٢٠٢٧</p>
+
+    <div class="cd" id="cd" aria-live="off">
+      <div class="cell"><div class="n" id="cd-d">٢٤</div><div class="u">يوم</div></div>
+      <div class="cell"><div class="n" id="cd-h">٠١</div><div class="u">ساعة</div></div>
+      <div class="cell"><div class="n" id="cd-m">١٥</div><div class="u">دقيقة</div></div>
+      <div class="cell"><div class="n" id="cd-s">٥٠</div><div class="u">ثانية</div></div>
+    </div>
+
+    <p class="msg">كل سنة وإنت معايا<br>وكل سنة وإحنا أحلى</p>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body></html>
